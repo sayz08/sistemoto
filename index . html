@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SİSTEM OTO ARHAVİ | Seç ve Ara</title>
+    <style>
+        :root { --red: #d32f2f; --green: #25D366; --blue: #1976d2; --dark: #121212; }
+        body { font-family: 'Poppins', sans-serif; background: #f4f4f4; margin: 0; text-align: center; }
+        .header { background: var(--dark); color: white; padding: 30px; border-bottom: 5px solid var(--red); }
+        .container { padding: 20px; max-width: 500px; margin: auto; }
+        
+        .service-card { background: white; border-radius: 20px; padding: 20px; margin-bottom: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-left: 10px solid #ddd; }
+        
+        /* ADIM 1: WHATSAPP MESAJI */
+        .btn-wp { display: block; background: var(--green); color: white; text-decoration: none; padding: 15px; border-radius: 12px; font-weight: bold; margin-bottom: 12px; font-size: 1.1rem; border-bottom: 4px solid #1a9c4d; }
+        
+        /* ADIM 2: DİREKT ARAMA */
+        .btn-call { display: block; background: var(--red); color: white; text-decoration: none; padding: 18px; border-radius: 12px; font-weight: 900; font-size: 1.4rem; box-shadow: 0 4px 0 #8b0000; transition: 0.1s; }
+        .btn-call:active { transform: translateY(4px); box-shadow: none; }
+        
+        h3 { margin-top: 0; color: #333; letter-spacing: 1px; font-size: 1.5rem; }
+        .footer { font-size: 0.9rem; color: #777; margin-top: 40px; padding-bottom: 20px; }
+        p { font-size: 0.9rem; color: #666; margin-bottom: 15px; font-style: italic; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1 style="margin:0;">SİSTEM OTO ARHAVİ</h1>
+    <p style="margin:5px 0 0 0; color: #ccc;">Sanayi Sitesi - Artvin Arhavi</p>
+</div>
+
+<div class="container">
+
+    <div class="service-card" style="border-color: var(--green);">
+        <h3>🧼 OTO YIKAMA</h3>
+        <p>Hizmeti bildirin, ardından bizi arayın.</p>
+        <a href="https://wa.me/905316284708?text=Oto%20yıkama%20hizmetini%20seçtim.%20Sizi%20arıyorum..." class="btn-wp">1. WhatsApp'tan Yaz</a>
+        <a href="tel:05316284708" class="btn-call">2. BİZİ ARAYIN</a>
+    </div>
+
+    <div class="service-card" style="border-color: var(--dark);">
+        <h3>🛠️ MEKANİK & ÇEKİCİ</h3>
+        <p>Arıza veya çekici lazımsa önce yazın, sonra arayın.</p>
+        <a href="https://wa.me/905387369845?text=Mekanik%2FÇekici%20hizmetini%20seçtim.%20Sizi%20arıyorum..." class="btn-wp">1. WhatsApp'tan Yaz</a>
+        <a href="tel:05387369845" class="btn-call">2. BİZİ ARAYIN</a>
+    </div>
+
+    <div class="service-card" style="border-color: var(--blue);">
+        <h3>⚡ OTO ELEKTRİK</h3>
+        <p>Elektrik işleri için bildirim yapın ve hemen arayın.</p>
+        <a href="https://wa.me/905324303191?text=Oto%20elektrik%20hizmetini%20seçtim.%20Sizi%20arıyorum..." class="btn-wp">1. WhatsApp'tan Yaz</a>
+        <a href="tel:05324303191" class="btn-call">2. BİZİ ARAYIN</a>
+    </div>
+
+    <div class="footer">
+        📍 Kale Mah. Sanayi Sitesi, D Blok, Arhavi<br>
+        <strong>Sistem Oto © 2026</strong>
+    </div>
+</div>
+
+</body>
+</html>
